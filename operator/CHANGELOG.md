@@ -1,6 +1,6 @@
 ## Main
 
-* **operator:** Align retention_delete_delay with Loki default of 2h
+* **operator:** Align retention_delete_delay with Loki default of 2h ([#1](https://github.com/r2d2rnd/loki/pull/1))
 
 ## [0.12.0](https://github.com/grafana/loki/compare/operator/v0.11.0...operator/v0.12.0) (2026-10-07)
 
